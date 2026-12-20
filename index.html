@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f28c28">
+<title>Keberagaman Peserta Didik dalam Pendidikan</title>
+<style>
+:root{--orange:#f28c28;--orange2:#ffad42;--yellow:#ffd84d;--cream:#fff8e8;--ink:#273044;--muted:#667085;--paper:#fff;--line:#f0dfbd;--shadow:0 12px 32px #8b5b1718}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fffaf0;color:var(--ink);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:#a84f00}button{font:inherit}.sidebar{position:fixed;inset:0 auto 0 0;width:286px;background:#242b3a;color:#fff;padding:24px 17px;overflow:auto;z-index:5;box-shadow:5px 0 24px #1d243322}
+.brand{display:flex;gap:11px;align-items:center;padding:4px 8px 20px;border-bottom:1px solid #ffffff20}.brand-mark{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--yellow),var(--orange));display:grid;place-items:center;color:#402500;font-size:22px;font-weight:900}.brand strong{display:block;font-size:14px;line-height:1.3}.brand small{color:#c6cad2;font-size:11px}
+.nav-label{font-size:10px;letter-spacing:1.6px;color:#aeb5c2;font-weight:800;margin:22px 9px 8px}.nav a{display:flex;align-items:center;gap:10px;text-decoration:none;color:#e8eaf0;padding:9px 11px;border-radius:10px;font-size:13px;margin:3px 0;transition:.2s}.nav a:hover,.nav a.active{background:#ffffff18;color:#ffe08a}.nav .num{font-size:10px;color:#ffc85a;font-weight:800;min-width:22px}
+.sidebar-foot{margin:24px 8px 4px;padding-top:16px;border-top:1px solid #ffffff20;color:#c6cad2;font-size:11px}
+main{margin-left:286px;max-width:1200px;padding:32px clamp(20px,4vw,58px) 70px}.hero{position:relative;overflow:hidden;border-radius:28px;padding:clamp(28px,5vw,58px);background:linear-gradient(125deg,#f28c28 0%,#ffb33f 52%,#ffe36a 100%);box-shadow:var(--shadow);color:#452700}.hero:after{content:"";position:absolute;width:300px;height:300px;border:42px solid #ffffff30;border-radius:50%;right:-80px;top:-100px}.eyebrow{font-weight:900;text-transform:uppercase;letter-spacing:2px;font-size:11px}.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.08;max-width:720px;margin:14px 0}.hero p{max-width:680px;font-size:17px;margin:0 0 22px}.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.pill{border:1px solid #6e410044;background:#ffffff55;border-radius:999px;padding:7px 12px;font-size:12px;font-weight:700}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.btn{border:0;border-radius:12px;padding:10px 16px;background:#382b1c;color:white;font-weight:800;cursor:pointer}.btn.secondary{background:#ffffff85;color:#432900;border:1px solid #70400030}.progress-wrap{display:flex;align-items:center;gap:12px;margin:22px 0 32px;color:var(--muted);font-size:12px}.progress{height:8px;background:#f2e7d3;border-radius:20px;flex:1;overflow:hidden}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--orange),var(--yellow));border-radius:20px;transition:.3s}
+section{scroll-margin-top:24px;margin:34px 0}.section-head{display:flex;align-items:flex-start;gap:14px;margin-bottom:18px}.section-index{flex:none;width:42px;height:42px;border-radius:14px;background:#fff0cf;color:#b75a00;display:grid;place-items:center;font-weight:900}.section-head h2{font-size:clamp(23px,3vw,30px);line-height:1.2;margin:2px 0 5px}.section-head p{margin:0;color:var(--muted);font-size:14px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:19px;padding:22px;margin:14px 0;box-shadow:0 6px 20px #8b5b1708}.card h3{margin:0 0 9px;font-size:18px;color:#9a4c00}.card h4{margin:17px 0 6px;color:#74400d}.card p:first-child{margin-top:0}.card p:last-child{margin-bottom:0}.callout{border-left:5px solid var(--orange);background:#fff4d9;padding:15px 18px;border-radius:0 14px 14px 0;margin:16px 0}.callout strong{color:#8d4500}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.mini{background:#fffaf0;border:1px solid #f3dfb6;border-radius:15px;padding:16px}.mini b{display:block;color:#9a4c00;margin-bottom:5px}.mini p{margin:0;font-size:14px}.tag{display:inline-block;border-radius:7px;background:#fff0c4;color:#865000;font-size:11px;font-weight:800;padding:3px 8px;margin:2px}
+ol,ul{padding-left:23px}li{margin:5px 0}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:11px 12px;text-align:left;vertical-align:top;border-bottom:1px solid #f0e3cb}th{background:#fff0ce;color:#7c4200}tr:last-child td{border-bottom:0}
+.diagram{display:flex;align-items:stretch;gap:9px;flex-wrap:wrap;margin:18px 0}.step{flex:1;min-width:130px;background:#fff4d8;border:1px solid #f3d18c;border-radius:14px;padding:15px;text-align:center;font-size:13px;font-weight:800;color:#774000}.arrow{align-self:center;color:#d77b15;font-size:22px;font-weight:900}
+.flow3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.flow3 .mini{text-align:center}.flow3 .symbol{font-size:27px;display:block;margin-bottom:7px}
+details{border:1px solid var(--line);border-radius:13px;padding:13px 16px;background:#fff;margin:10px 0}summary{font-weight:800;color:#8d4a00;cursor:pointer}details p{margin-bottom:4px}
+.case{background:linear-gradient(135deg,#fff7e5,#fff);border:1px solid #f1d49a;border-radius:18px;padding:20px}
+.question{padding:17px 0;border-bottom:1px solid #f0e3cb}.question:last-child{border:0}.question p{margin:0 0 9px;font-weight:700}.question textarea{width:100%;min-height:76px;border:1px solid #e5d2ac;border-radius:10px;padding:10px;font:inherit;background:#fffdfa}
+.quiz-option{display:block;margin:8px 0;padding:10px 12px;border:1px solid #ead8b7;border-radius:10px;cursor:pointer;font-size:14px}.quiz-option input{margin-right:8px}.feedback{font-size:13px;font-weight:700;margin-top:8px}
+.ref-list li{margin:9px 0;overflow-wrap:anywhere}.footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:12px;margin-top:44px}
+.mobile-top{display:none;position:sticky;top:0;z-index:8;background:#242b3a;color:#fff;padding:11px 16px;align-items:center;justify-content:space-between}.mobile-top button{background:#ffffff18;border:1px solid #ffffff30;color:white;border-radius:9px;padding:7px 11px}
+@media(max-width:850px){.sidebar{transform:translateX(-100%);transition:transform .25s;width:285px}.sidebar.open{transform:translateX(0)}main{margin-left:0;padding:20px 17px 55px}.mobile-top{display:flex}.hero{border-radius:20px}.grid{grid-template-columns:1fr}.flow3{grid-template-columns:1fr}.arrow{transform:rotate(90deg);margin:auto}.progress-wrap{margin-top:17px}}
+@media print{.sidebar,.mobile-top,.hero-actions,.progress-wrap,.btn{display:none!important}main{margin:0;max-width:none;padding:0}.hero{box-shadow:none;break-inside:avoid}section{break-inside:avoid}.card{box-shadow:none}}
+</style>
+</head>
+<body>
+<div class="mobile-top"><strong>📚 Modul Keberagaman</strong><button onclick="toggleNav()">☰ Navigasi</button></div>
+<aside class="sidebar" id="sidebar">
+ <div class="brand"><div class="brand-mark">K</div><div><strong>RUANG BELAJAR<br>INKLUSIF</strong><small>Modul pembelajaran digital</small></div></div>
+ <div class="nav-label">DAFTAR ISI</div>
+ <nav class="nav" id="nav">
+  <a href="#awal" class="active"><span class="num">00</span> Beranda & Capaian</a>
+  <a href="#A"><span class="num">01</span> Hakikat Keberagaman</a>
+  <a href="#B"><span class="num">02</span> Dimensi Keberagaman</a>
+  <a href="#C"><span class="num">03</span> Kesetaraan & Keadilan</a>
+  <a href="#D"><span class="num">04</span> Pendidikan Inklusif</a>
+  <a href="#E"><span class="num">05</span> Hambatan Keberagaman</a>
+  <a href="#F"><span class="num">06</span> Peran Guru</a>
+  <a href="#G"><span class="num">07</span> Universal Design for Learning</a>
+  <a href="#H"><span class="num">08</span> Kebijakan Indonesia</a>
+  <a href="#I"><span class="num">09</span> Analisis Kasus</a>
+  <a href="#J"><span class="num">10</span> Refleksi Calon Guru</a>
+  <a href="#K"><span class="num">11</span> Pertanyaan Pendalaman</a>
+  <a href="#L"><span class="num">12</span> Kesimpulan</a>
+  <a href="#pustaka"><span class="num">13</span> Daftar Pustaka</a>
+  <a href="#evaluasi"><span class="num">★</span> Cek Pemahaman</a>
+ </nav>
+ <div class="sidebar-foot">Dr. Ifit Novita Sari, S. Sos., M. Pd.<br>PBSI FKIP Universitas Islam Malang</div>
+</aside>
+<main>
+<section id="awal">
+ <div class="hero">
+  <div class="eyebrow">Modul pembelajaran • Pendidikan</div>
+  <h1>Keberagaman Peserta Didik dalam Pendidikan</h1>
+  <p>Memahami perbedaan, membangun kesempatan yang adil, dan merancang pengalaman belajar yang aman, bermakna, serta inklusif bagi setiap peserta didik.</p>
+  <div class="meta"><span class="pill">🧡 Warna dominan: Orange</span><span class="pill">💛 Aksen: Kuning</span><span class="pill">📖 Materi perkuliahan</span></div>
+  <div class="hero-actions"><button class="btn" onclick="document.querySelector('#A').scrollIntoView()">Mulai Belajar →</button><button class="btn secondary" onclick="window.print()">Cetak / Simpan PDF</button></div>
+ </div>
+ <div class="progress-wrap"><span>Progres membaca</span><div class="progress"><span id="bar"></span></div><b id="pct">0%</b></div>
+ <div class="card">
+  <h3>Identitas Modul</h3>
+  <div class="grid">
+   <div class="mini"><b>Penulis/Pengembang</b><p>Dr. Ifit Novita Sari, S. Sos., M. Pd.</p></div>
+   <div class="mini"><b>Institusi</b><p>PBSI FKIP Universitas Islam Malang</p></div>
+  </div>
+ </div>
+ <div class="card">
+  <h3>Capaian Pembelajaran</h3>
+  <p>Setelah mempelajari materi ini, mahasiswa diharapkan mampu:</p>
+  <ol>
+   <li>Menjelaskan konsep keberagaman peserta didik dalam pendidikan.</li>
+   <li>Mengidentifikasi berbagai dimensi keberagaman peserta didik.</li>
+   <li>Menganalisis pengaruh keberagaman terhadap proses dan hasil pembelajaran.</li>
+   <li>Menjelaskan hubungan antara keberagaman, kesetaraan, keadilan, dan pendidikan inklusif.</li>
+   <li>Menganalisis hambatan yang dialami peserta didik akibat perbedaan latar belakang, karakteristik, dan kebutuhan belajar.</li>
+   <li>Merumuskan alternatif tindakan pendidik untuk menciptakan lingkungan belajar yang menghargai keberagaman.</li>
+  </ol>
+ </div>
+</section>
+
+<section id="A">
+ <div class="section-head"><div class="section-index">A</div><div><h2>Hakikat Keberagaman Peserta Didik dalam Pendidikan</h2><p>Keberagaman adalah kenyataan dasar dalam setiap ruang belajar.</p></div></div>
+ <div class="card">
+  <h3>1. Pengertian Keberagaman Peserta Didik</h3>
+  <p>Setiap peserta didik merupakan individu yang unik. Meskipun berada dalam kelas yang sama, peserta didik tidak selalu memiliki kemampuan, pengalaman, kebutuhan, latar belakang keluarga, bahasa, budaya, dan kondisi sosial yang sama. Perbedaan tersebut merupakan kenyataan yang tidak dapat dipisahkan dari proses pendidikan.</p>
+  <div class="callout"><strong>Keberagaman peserta didik (learner diversity)</strong> adalah kondisi adanya perbedaan karakteristik, identitas, pengalaman, kemampuan, kebutuhan, serta latar belakang sosial dan budaya di antara individu yang mengikuti proses pendidikan.</div>
+  <p>Keberagaman dapat terlihat langsung, seperti perbedaan usia atau kondisi fisik. Ada pula keberagaman yang tidak mudah diamati, seperti pengalaman traumatis, kemampuan membaca, kondisi psikologis, motivasi belajar, dan dukungan keluarga.</p>
+  <p>UNESCO melalui <i>Global Education Monitoring Report 2020: Inclusion and Education, All Means All</i> menegaskan bahwa kesempatan memperoleh pendidikan dapat dipengaruhi oleh identitas, latar belakang, dan kemampuan peserta didik, termasuk kemiskinan, disabilitas, bahasa, etnis, agama, lokasi geografis, dan kondisi sosial lainnya.</p>
+ </div>
+ <div class="card">
+  <h3>Contoh dalam Lingkungan Sekolah</h3>
+  <p>Bayangkan kelas VII SMP yang terdiri atas 32 peserta didik. Di dalamnya terdapat peserta didik dari keluarga berpenghasilan tinggi maupun buruh harian; pengguna bahasa Jawa maupun bahasa Indonesia di rumah; pembaca yang lancar maupun yang masih kesulitan; peserta didik dengan hambatan pendengaran; peserta didik yang percaya diri berbicara dan yang membutuhkan waktu untuk menyampaikan pendapat.</p>
+  <p>Mereka berada dalam kelas yang sama, tetapi membawa pengalaman dan kebutuhan yang berbeda. Jika guru menerapkan satu cara pembelajaran tanpa mempertimbangkan perbedaan tersebut, sebagian peserta didik mungkin kesulitan mengikuti pembelajaran. Sebaliknya, pemahaman terhadap keberagaman dapat memperkaya pengalaman belajar seluruh peserta didik.</p>
+  <div class="callout"><strong>Prinsip penting:</strong> keberagaman bukan masalah yang harus dihilangkan, melainkan kenyataan yang perlu dipahami dan direspons secara tepat dalam pendidikan.</div>
+ </div>
+</section>
+
+<section id="B">
+ <div class="section-head"><div class="section-index">B</div><div><h2>Dimensi Keberagaman Peserta Didik</h2><p>Perbedaan hadir dalam banyak aspek dan dapat saling beririsan.</p></div></div>
+ <div class="card"><h3>1. Kemampuan Kognitif dan Akademik</h3>
+  <p>Kemampuan kognitif berkaitan dengan proses mental untuk memahami, mengingat, mengolah informasi, bernalar, dan memecahkan masalah. Tingkat penguasaan pengetahuan dan keterampilan berbeda-beda, dipengaruhi pengalaman belajar, kesempatan pendidikan, lingkungan, serta dukungan yang diterima.</p>
+  <p>Dalam pembelajaran Bahasa Indonesia, sebagian peserta didik dapat memahami teks argumentasi dengan cepat, sedangkan yang lain masih kesulitan membedakan fakta dan opini. Hal ini tidak berarti peserta didik yang membutuhkan waktu lebih lama memiliki potensi rendah. Kemampuan akademik dapat berkembang melalui pengalaman dan dukungan yang sesuai.</p>
+  <h4>Contoh penerapan</h4><p>Ketika menganalisis artikel opini, guru dapat menyediakan teks dengan kompleksitas sesuai kebutuhan, menjelaskan kosakata sulit, menggunakan pertanyaan pemandu, membuka diskusi kelompok, dan memberi tantangan analisis tambahan bagi peserta didik yang telah menguasai materi. Tujuan pembelajaran tetap sama, sedangkan dukungan disesuaikan. Pendekatan ini sejalan dengan Panduan Pembelajaran dan Asesmen Edisi Revisi 2025 yang menekankan pembelajaran adaptif, asesmen formatif, dan penyesuaian proses belajar.</p>
+ </div>
+ <div class="card"><h3>2. Sosial dan Ekonomi</h3>
+  <p>Kondisi sosial ekonomi keluarga dapat memengaruhi pengalaman pendidikan, antara lain ketersediaan fasilitas belajar, akses internet dan perangkat digital, kesempatan mengikuti kegiatan tambahan, dukungan belajar di rumah, kesehatan dan gizi, serta waktu untuk belajar. Kondisi ekonomi tidak boleh digunakan untuk menilai kecerdasan, karakter, atau masa depan peserta didik.</p>
+  <p><b>Contoh:</b> tugas membuat video dengan aplikasi tertentu dapat merugikan peserta didik yang perangkatnya sederhana atau harus berbagi telepon dengan anggota keluarga. Guru dapat memberi pilihan produk berupa video sederhana, rekaman audio, presentasi, atau tulisan argumentatif. Indikator penilaian tetap harus sesuai dengan kompetensi yang hendak diukur.</p>
+  <div class="callout">Mengurangi hambatan yang tidak relevan bukan berarti menurunkan kualitas pembelajaran.</div>
+ </div>
+ <div class="card"><h3>3. Bahasa dan Budaya</h3>
+  <p>Indonesia memiliki beragam bahasa daerah, tradisi, nilai, dan praktik sosial. Pengalaman kebahasaan dan kebudayaan peserta didik dapat menjadi kekayaan pembelajaran, khususnya Bahasa Indonesia. Namun, hambatan muncul jika identitas bahasa tidak dihargai.</p>
+  <p><b>Contoh:</b> siswa pindahan dari Nusa Tenggara Timur menggunakan logat daerah berbeda dan ditertawakan teman sekelas. Guru perlu menjelaskan bahwa variasi logat merupakan kekayaan bahasa Indonesia serta dapat mengembangkan diskusi tentang variasi bahasa, dialek, dan identitas budaya.</p>
+  <p><b>Implikasi bagi calon guru Bahasa Indonesia:</b> pembelajaran bahasa tidak boleh menjadi sarana merendahkan identitas bahasa daerah. Guru tetap mengajarkan bahasa Indonesia sesuai konteks dan kaidah tanpa mempermalukan peserta didik karena logatnya.</p>
+ </div>
+ <div class="card"><h3>4. Agama dan Keyakinan</h3>
+  <p>Peserta didik berasal dari berbagai latar belakang agama dan keyakinan. Pendidikan perlu mengembangkan sikap saling menghormati, toleransi, dan penghargaan terhadap kebebasan beragama.</p>
+  <ul><li>Setiap peserta didik dapat menjalankan kewajiban agamanya.</li><li>Tidak ada peserta didik yang dipaksa mengikuti praktik ibadah agama lain.</li><li>Kegiatan sekolah tidak menghina agama tertentu.</li><li>Peserta didik dibiasakan menghargai perbedaan keyakinan.</li></ul>
+  <p>Pendidikan yang menghargai keberagaman agama tidak menghilangkan identitas keagamaan, tetapi membantu peserta didik hidup berdampingan secara damai. Dalam konteks Universitas Islam Malang, hal ini dapat dihubungkan dengan nilai Ahlussunnah wal Jamaah: <i>tasamuh</i> (toleransi), <i>tawassuth</i> (moderat), <i>tawazun</i> (seimbang), dan <i>i'tidal</i> (adil).</p>
+ </div>
+ <div class="card"><h3>5. Gender</h3>
+  <p>Persoalan penting bukan sekadar perbedaan antara peserta didik laki-laki dan perempuan, tetapi kemungkinan munculnya stereotip dan perlakuan tidak adil. Anggapan bahwa laki-laki selalu lebih unggul dalam matematika atau perempuan selalu lebih baik dalam bahasa merupakan generalisasi yang tidak dapat dijadikan dasar penilaian individu.</p>
+  <p>Contohnya, guru yang selalu menunjuk siswa laki-laki sebagai ketua kelompok dan siswa perempuan sebagai pencatat dapat memperkuat stereotip. Semua peserta didik perlu memperoleh kesempatan memimpin diskusi, menyampaikan pendapat, mengambil keputusan, mengembangkan komunikasi, dan menunjukkan kemampuan akademik.</p>
+ </div>
+ <div class="card"><h3>6. Kondisi Fisik, Sensorik, dan Disabilitas</h3>
+  <p>Sebagian peserta didik memiliki kondisi fisik, sensorik, intelektual, atau psikososial yang memerlukan dukungan tertentu. Keberagaman ini perlu dipahami melalui pendekatan berbasis hak, bukan semata-mata berdasarkan keterbatasan individu.</p>
+  <p>UU Nomor 8 Tahun 2016 menegaskan kesamaan kesempatan, aksesibilitas, dan akomodasi yang layak. PP Nomor 13 Tahun 2020 mengatur akomodasi yang layak bagi peserta didik penyandang disabilitas.</p>
+  <h4>Contoh dukungan untuk peserta didik dengan hambatan pendengaran</h4>
+  <ol><li>Menyediakan instruksi tertulis.</li><li>Menggunakan media pembelajaran dengan teks.</li><li>Memastikan posisi guru memungkinkan komunikasi yang jelas.</li><li>Memberikan akses pada dukungan komunikasi yang sesuai.</li><li>Berkolaborasi dengan peserta didik, keluarga, dan tenaga profesional apabila diperlukan.</li></ol>
+  <p>Kebutuhan peserta didik tidak selalu sama meskipun kategori disabilitasnya serupa. Dukungan ditentukan berdasarkan kebutuhan individual, bukan asumsi atau label.</p>
+ </div>
+ <div class="card"><h3>7. Kondisi Psikologis dan Sosial-Emosional</h3>
+  <p>Peserta didik memiliki kondisi emosional, motivasi, rasa percaya diri, serta kemampuan berinteraksi sosial yang berbeda. Sebagian mudah menyampaikan pendapat; sebagian lain membutuhkan waktu untuk merasa nyaman. Motivasi juga dapat dipengaruhi pengalaman kegagalan, tekanan sosial, atau kondisi keluarga.</p>
+  <p>Jika peserta didik kesulitan presentasi spontan, guru dapat memberi latihan dalam kelompok kecil, kesempatan menggunakan catatan, waktu persiapan, umpan balik membangun, dan peningkatan tantangan secara bertahap. Tujuannya mengembangkan kemampuan berbicara melalui proses yang aman, bukan menghindari keterampilan tersebut.</p>
+ </div>
+ <div class="card"><h3>Ringkasan tujuh dimensi</h3><div class="grid">
+  <div class="mini"><b>🧠 Kognitif-akademik</b><p>Kemampuan memahami, bernalar, membaca, dan mengolah informasi.</p></div>
+  <div class="mini"><b>🏠 Sosial-ekonomi</b><p>Fasilitas, akses, dukungan keluarga, dan kesempatan belajar.</p></div>
+  <div class="mini"><b>🗣️ Bahasa-budaya</b><p>Bahasa rumah, dialek, tradisi, nilai, dan pengalaman budaya.</p></div>
+  <div class="mini"><b>🕊️ Agama-keyakinan</b><p>Hak menjalankan keyakinan dan penghormatan antarumat.</p></div>
+  <div class="mini"><b>⚖️ Gender</b><p>Kesempatan setara tanpa stereotip peran.</p></div>
+  <div class="mini"><b>♿ Fisik-sensorik-disabilitas</b><p>Aksesibilitas dan akomodasi sesuai kebutuhan individual.</p></div>
+  <div class="mini"><b>💬 Psikologis-sosial emosional</b><p>Motivasi, rasa aman, percaya diri, dan relasi sosial.</p></div>
+ </div></div>
+</section>
+
+<section id="C">
+ <div class="section-head"><div class="section-index">C</div><div><h2>Keberagaman, Kesetaraan, dan Keadilan</h2><p>Mengenali perbedaan perlu diikuti dengan keputusan pendidikan yang adil.</p></div></div>
+ <div class="flow3">
+  <div class="mini"><span class="symbol">🌈</span><b>Diversity — Keberagaman</b><p>Perbedaan karakteristik, identitas, pengalaman, dan kebutuhan peserta didik.</p></div>
+  <div class="mini"><span class="symbol">🤝</span><b>Equality — Kesetaraan</b><p>Setiap peserta didik memiliki hak dan kedudukan yang setara serta kesempatan memperoleh pendidikan.</p></div>
+  <div class="mini"><span class="symbol">⚖️</span><b>Equity — Keadilan</b><p>Dukungan mempertimbangkan kondisi dan hambatan agar kesempatan belajar menjadi adil.</p></div>
+ </div>
+ <div class="card"><h3>Perbedaan Equality dan Equity</h3>
+  <div class="table-wrap"><table><thead><tr><th>Situasi</th><th>Equality</th><th>Equity</th></tr></thead><tbody>
+  <tr><td>Pembelajaran membaca</td><td>Semua siswa mendapat bahan bacaan yang sama.</td><td>Bahan dan dukungan membaca disesuaikan dengan kebutuhan.</td></tr>
+  <tr><td>Ujian</td><td>Semua siswa mendapat durasi yang sama.</td><td>Peserta didik yang memerlukan akomodasi dapat memperoleh penyesuaian waktu.</td></tr>
+  <tr><td>Pembelajaran digital</td><td>Semua siswa wajib menggunakan aplikasi yang sama.</td><td>Sekolah menyediakan alternatif akses bagi siswa dengan keterbatasan perangkat.</td></tr>
+  <tr><td>Pembelajaran bahasa</td><td>Semua siswa menggunakan sumber belajar yang sama.</td><td>Guru memberi bantuan kosakata bagi siswa yang membutuhkan.</td></tr>
+  <tr><td>Akses ruang kelas</td><td>Semua siswa menggunakan pintu masuk yang sama.</td><td>Sekolah menyediakan akses yang dapat digunakan peserta didik dengan hambatan mobilitas.</td></tr>
+  </tbody></table></div>
+  <div class="callout"><strong>Catatan:</strong> equity bukan kemudahan tanpa batas atau penurunan standar. Keadilan berarti mengurangi hambatan yang tidak relevan agar peserta didik memiliki kesempatan layak untuk menunjukkan kompetensinya.</div>
+  <p>UNICEF (2024) melalui <i>All In: Towards Tangible Solutions for Equity and Inclusion in Education</i> menguraikan praktik untuk membantu kelompok yang terpinggirkan memperoleh akses pendidikan berkualitas melalui fleksibilitas dan solusi sesuai konteks.</p>
+ </div>
+</section>
+
+<section id="D">
+ <div class="section-head"><div class="section-index">D</div><div><h2>Hubungan Keberagaman dengan Pendidikan Inklusif</h2><p>Inklusi memastikan semua peserta didik dapat mengakses, berpartisipasi, dan memperoleh manfaat pendidikan.</p></div></div>
+ <div class="card">
+  <p>Pendidikan inklusif mengakui keberagaman peserta didik dan berupaya memastikan seluruh peserta didik dapat mengakses, berpartisipasi, dan memperoleh manfaat dari pendidikan. Inklusi tidak hanya berkaitan dengan keberadaan peserta didik penyandang disabilitas di sekolah umum. Prinsip UNESCO, <i>All Means All</i>, menegaskan perhatian kepada seluruh kelompok yang berisiko mengalami pengucilan, termasuk anak penyandang disabilitas dan penutur bahasa minoritas.</p>
+  <h3>Tiga dimensi penting pendidikan inklusif</h3>
+  <div class="diagram">
+   <div class="step">1. AKSES<br><small>Kesempatan memasuki dan mengikuti pendidikan</small></div><div class="arrow">→</div>
+   <div class="step">2. PARTISIPASI<br><small>Keterlibatan nyata dalam kegiatan belajar</small></div><div class="arrow">→</div>
+   <div class="step">3. KEBERHASILAN BELAJAR<br><small>Dukungan untuk mengembangkan kompetensi</small></div>
+  </div>
+  <ul><li><b>Akses:</b> sekolah menyediakan fasilitas agar pengguna kursi roda dapat memasuki ruang kelas.</li><li><b>Partisipasi:</b> peserta didik dengan hambatan pendengaran memperoleh akses informasi untuk mengikuti diskusi.</li><li><b>Keberhasilan belajar:</b> guru memberi bimbingan membaca bertahap bagi peserta didik yang kesulitan memahami teks.</li></ul>
+  <div class="callout">Sekolah yang menerima semua peserta didik tetapi tidak menyediakan dukungan pembelajaran belum melaksanakan pendidikan inklusif secara optimal.</div>
+ </div>
+</section>
+
+<section id="E">
+ <div class="section-head"><div class="section-index">E</div><div><h2>Hambatan dalam Mengelola Keberagaman</h2><p>Keberagaman menjadi kekuatan jika lingkungan sekolah mampu meresponsnya.</p></div></div>
+ <div class="card"><h3>1. Stereotip dan Prasangka</h3><p>Stereotip merupakan generalisasi terhadap seseorang berdasarkan keanggotaan kelompok tertentu. Contohnya: siswa dari keluarga miskin dianggap kurang mampu; siswa pendiam dianggap tidak cerdas; siswa dengan disabilitas dianggap selalu membutuhkan bantuan; atau siswa dari daerah tertentu dianggap memiliki kemampuan akademik rendah.</p><p>Stereotip dapat memengaruhi ekspektasi guru dan kesempatan belajar. Guru perlu menilai berdasarkan bukti kemampuan dan perkembangan individual, bukan prasangka.</p></div>
+ <div class="card"><h3>2. Diskriminasi</h3><p>Diskriminasi terjadi ketika seseorang memperoleh perlakuan merugikan berdasarkan karakteristik atau identitas tertentu. Contohnya penolakan peserta didik karena disabilitas, penghinaan terhadap bahasa daerah, atau pembatasan kesempatan mengikuti kegiatan sekolah tanpa alasan pendidikan yang sah. Dampaknya dapat menghambat rasa aman, partisipasi, dan perkembangan.</p></div>
+ <div class="card"><h3>3. Perundungan dan Pengucilan Sosial</h3><p>Peserta didik yang dianggap berbeda dapat menjadi sasaran ejekan, pengucilan, atau kekerasan, misalnya karena logat bahasa, kondisi ekonomi, atau karakteristik fisik. Sekolah perlu membangun budaya saling menghormati, menyediakan mekanisme pelaporan aman, dan menangani kekerasan secara serius.</p></div>
+ <div class="card"><h3>4. Ketimpangan Akses Pembelajaran</h3><p>Ketimpangan dapat terjadi karena keterbatasan ekonomi, lokasi geografis, akses internet, kondisi disabilitas, keterbatasan fasilitas sekolah, dan dukungan keluarga yang berbeda. UNICEF (2024) menekankan perlunya memperhatikan kelompok yang menghadapi beberapa hambatan secara bersamaan.</p>
+  <h4>Keberagaman yang saling beririsan</h4><p>Seorang siswa penyandang disabilitas yang tinggal di daerah terpencil dan berasal dari keluarga kurang mampu mungkin menghadapi hambatan aksesibilitas, transportasi, ekonomi, dan ketersediaan layanan pendidikan sekaligus. Guru perlu memahami bagaimana berbagai kondisi saling memengaruhi pengalaman belajar.</p>
+ </div>
+</section>
+
+<section id="F">
+ <div class="section-head"><div class="section-index">F</div><div><h2>Peran Guru dalam Menghargai Keberagaman</h2><p>Peran guru mencakup strategi mengajar, sikap, komunikasi, dan pengambilan keputusan.</p></div></div>
+ <div class="card"><h3>1. Mengenali Karakteristik Peserta Didik</h3><p>Guru perlu memahami kemampuan awal, kebutuhan belajar, minat, pengalaman, dan hambatan yang mungkin dialami peserta didik. Informasi dapat diperoleh melalui:</p><ul><li>asesmen awal;</li><li>observasi;</li><li>dialog dengan peserta didik;</li><li>komunikasi dengan keluarga;</li><li>analisis hasil belajar;</li><li>kolaborasi dengan tenaga profesional apabila diperlukan.</li></ul><p>Informasi digunakan untuk mendukung pembelajaran, bukan memberikan label yang membatasi potensi peserta didik.</p></div>
+ <div class="card"><h3>2. Membangun Lingkungan Belajar yang Aman</h3><ol><li>Tidak ada penghinaan terhadap perbedaan.</li><li>Ada kesempatan menyampaikan pendapat.</li><li>Guru menggunakan bahasa yang menghormati peserta didik.</li><li>Konflik ditangani secara adil.</li><li>Dukungan tersedia ketika peserta didik mengalami kesulitan.</li></ol></div>
+ <div class="card"><h3>3. Menggunakan Materi yang Merepresentasikan Keberagaman</h3><p>Dalam pembelajaran Bahasa Indonesia, guru dapat menggunakan cerita rakyat dari berbagai daerah, teks tentang kehidupan perkotaan dan perdesaan, karya sastra yang menggambarkan keberagaman budaya, teks tentang pengalaman penyandang disabilitas, dan bacaan tentang keadilan sosial.</p></div>
+ <div class="card"><h3>4. Memberikan Kesempatan Berpartisipasi</h3><p>Pembelajaran tidak boleh hanya didominasi peserta didik yang paling aktif atau paling cepat memahami materi. Dalam diskusi kelompok, peran pemimpin diskusi, pencatat, penyaji, dan penanggap dapat dibagi secara bergantian agar setiap peserta didik memiliki kesempatan mengembangkan keterampilan.</p></div>
+ <div class="callout"><b>Alur tindakan guru:</b><div class="diagram"><div class="step">Kenali kebutuhan</div><div class="arrow">→</div><div class="step">Rancang dukungan</div><div class="arrow">→</div><div class="step">Buka partisipasi</div><div class="arrow">→</div><div class="step">Pantau & refleksi</div></div></div>
+</section>
+
+<section id="G">
+ <div class="section-head"><div class="section-index">G</div><div><h2>Universal Design for Learning (UDL)</h2><p>Merancang pembelajaran untuk mengurangi hambatan dan memperluas partisipasi.</p></div></div>
+ <div class="card">
+  <p>Universal Design for Learning (UDL) merupakan kerangka perancangan pembelajaran yang bertujuan mengurangi hambatan belajar dan memperluas kesempatan peserta didik untuk mengakses serta berpartisipasi dalam pembelajaran. CAST melalui <i>Universal Design for Learning Guidelines Version 3.0</i> (2024) mengembangkan tiga prinsip utama:</p>
+  <div class="grid">
+   <div class="mini"><b>🎯 1. Multiple Means of Engagement</b><p>Menyediakan berbagai cara membangun keterlibatan dan motivasi: pilihan topik tugas, kasus dekat dengan kehidupan peserta didik, kegiatan kolaboratif, tantangan sesuai kemampuan, dan rasa memiliki komunitas kelas.</p></div>
+   <div class="mini"><b>🧩 2. Multiple Means of Representation</b><p>Menyajikan informasi dalam berbagai bentuk: teks, penjelasan lisan, video dengan teks, contoh konkret, dan bahan bacaan digital yang aksesibel.</p></div>
+   <div class="mini"><b>🎤 3. Multiple Means of Action and Expression</b><p>Memberi berbagai cara menunjukkan pemahaman: esai, presentasi, laporan, rekaman audio, atau karya digital.</p></div>
+   <div class="mini"><b>📌 Prinsip kesesuaian</b><p>Pilihan bentuk tugas tetap harus sesuai kompetensi yang dinilai. Jika tujuan pembelajaran adalah menulis teks argumentasi, peserta didik tetap perlu menunjukkan keterampilan menulis.</p></div>
+  </div>
+  <div class="callout">Penyajian informasi melalui beberapa bentuk bukan berarti setiap peserta didik memiliki satu gaya belajar tetap. Tujuannya memperluas akses informasi dan mengurangi hambatan.</div>
+ </div>
+ <div class="card"><h3>Contoh UDL dalam Pembelajaran Bahasa Indonesia</h3><p><b>Materi: Analisis Teks Persuasi.</b> Guru menyediakan teks persuasi bertema kesehatan, lingkungan, dan penggunaan media sosial. Peserta didik memilih tema yang menarik. Guru menyediakan teks tertulis, penjelasan konsep, dan contoh analisis. Peserta didik menganalisis struktur serta penggunaan bahasa persuasif, lalu menyampaikan hasil melalui laporan tertulis atau presentasi selama indikator kompetensi tetap terpenuhi.</p></div>
+</section>
+
+<section id="H">
+ <div class="section-head"><div class="section-index">H</div><div><h2>Keberagaman dalam Kebijakan Pendidikan Indonesia</h2><p>Penghargaan terhadap keberagaman memiliki landasan kebijakan nasional.</p></div></div>
+ <div class="card">
+  <div class="diagram">
+   <div class="step">UU 20/2003<br><small>Sistem Pendidikan Nasional</small></div><div class="arrow">→</div>
+   <div class="step">UU 8/2016<br><small>Penyandang Disabilitas</small></div><div class="arrow">→</div>
+   <div class="step">PP 13/2020<br><small>Akomodasi yang Layak</small></div>
+  </div>
+  <h3>1. Undang-Undang Nomor 20 Tahun 2003</h3><p>Undang-undang tentang Sistem Pendidikan Nasional menegaskan prinsip penyelenggaraan pendidikan secara demokratis, berkeadilan, dan tidak diskriminatif. Prinsip tersebut menjadi landasan pendidikan yang menghargai keberagaman.</p>
+  <h3>2. Undang-Undang Nomor 8 Tahun 2016</h3><p>Memberikan dasar hukum bagi penghormatan, perlindungan, dan pemenuhan hak penyandang disabilitas, termasuk hak pendidikan.</p>
+  <h3>3. Peraturan Pemerintah Nomor 13 Tahun 2020</h3><p>Mengatur penyediaan akomodasi yang layak bagi peserta didik penyandang disabilitas agar dapat menikmati hak pendidikan berdasarkan kesetaraan.</p>
+  <h3>4. Panduan Pelaksanaan Pendidikan Inklusif (2022)</h3><p>Panduan Kementerian Pendidikan memberikan arahan mengenai karakteristik peserta didik berkebutuhan khusus dan pelaksanaan pendidikan inklusif di satuan pendidikan. Inklusi dipandang sebagai filosofi yang mengakui pentingnya kehadiran dan partisipasi seluruh peserta didik.</p>
+  <h3>5. Kebijakan Pembelajaran Mendalam</h3><p>Pendekatan Pembelajaran Mendalam menekankan pembelajaran yang berkesadaran, bermakna, dan menggembirakan. Panduan Pembelajaran dan Asesmen Edisi Revisi 2025 menempatkan pembelajaran sebagai proses yang memuliakan peserta didik serta mengembangkan kompetensi holistik melalui pengalaman memahami, mengaplikasi, dan merefleksi. Pembelajaran mendalam bukan kurikulum baru, melainkan pendekatan yang dapat diterapkan dalam kerangka kurikulum yang berlaku.</p>
+ </div>
+</section>
+
+<section id="I">
+ <div class="section-head"><div class="section-index">I</div><div><h2>Analisis Kasus Keberagaman Peserta Didik</h2><p>Kasus ilustratif untuk menghubungkan konsep dengan keputusan pedagogis.</p></div></div>
+ <div class="case">
+  <span class="tag">Kasus ilustratif • Kelas VIII SMP</span>
+  <h3>Keberagaman dalam Kelas Bahasa Indonesia</h3>
+  <p>Seorang guru Bahasa Indonesia mengajar kelas VIII dengan 30 peserta didik. Di kelas terdapat lima peserta didik yang kesulitan memahami teks panjang, dua peserta didik unggul dalam menulis, seorang peserta didik dengan hambatan pendengaran, beberapa peserta didik dengan keterbatasan akses internet, dan seorang peserta didik pindahan dengan logat daerah berbeda.</p>
+  <p>Guru memberikan tugas membuat video ulasan novel dan mewajibkan semua peserta didik menggunakan aplikasi penyuntingan tertentu. Saat presentasi, siswa pindahan diejek karena logatnya. Peserta didik dengan hambatan pendengaran kesulitan memahami instruksi yang hanya disampaikan secara lisan.</p>
+ </div>
+ <div class="card"><h3>Analisis masalah</h3><ol><li>Kewajiban menggunakan aplikasi tertentu berpotensi tidak adil bagi peserta didik dengan keterbatasan perangkat dan internet.</li><li>Instruksi yang hanya lisan menjadi hambatan bagi peserta didik dengan hambatan pendengaran.</li><li>Ejekan terhadap logat daerah menunjukkan persoalan penerimaan keberagaman budaya dan bahasa.</li><li>Tugas yang sama tanpa dukungan sesuai kebutuhan dapat menghambat peserta didik dengan kemampuan literasi berbeda.</li></ol></div>
+ <div class="card"><h3>Alternatif penyelesaian</h3><ol><li>Menjelaskan kembali tujuan pembelajaran dan kompetensi yang harus dicapai.</li><li>Menyediakan instruksi tertulis dan lisan.</li><li>Memberikan pilihan media tugas yang sesuai tujuan pembelajaran.</li><li>Memberikan dukungan membaca bagi peserta didik yang membutuhkan.</li><li>Menghentikan ejekan dan mengembangkan kesepakatan kelas yang menghargai perbedaan.</li><li>Menggunakan keberagaman bahasa sebagai bahan pembelajaran.</li><li>Melakukan asesmen berdasarkan indikator kompetensi yang jelas.</li></ol></div>
+</section>
+
+<section id="J">
+ <div class="section-head"><div class="section-index">J</div><div><h2>Refleksi bagi Calon Guru</h2><p>Kompetensi pedagogik dan sosial dimulai dari pemahaman terhadap peserta didik.</p></div></div>
+ <div class="card">
+  <p>Memahami keberagaman peserta didik merupakan bagian penting dari pembentukan kompetensi pedagogik dan sosial calon guru. Guru profesional tidak cukup hanya menguasai materi pelajaran. Guru juga perlu memahami siapa peserta didiknya, bagaimana kondisi mereka, hambatan apa yang dihadapi, serta dukungan apa yang diperlukan agar dapat belajar optimal.</p>
+  <p>Dalam perspektif pendidikan inklusif, keberhasilan pembelajaran tidak diukur dari keseragaman kemampuan seluruh peserta didik. Keberhasilan juga dilihat dari kemampuan sekolah dan guru menciptakan kesempatan belajar yang adil, meningkatkan partisipasi, dan membantu setiap peserta didik berkembang.</p>
+  <div class="callout"><strong>Pertanyaan refleksi:</strong> Apakah rancangan pembelajaran saya memungkinkan peserta didik dengan latar belakang, kemampuan, dan kebutuhan yang berbeda untuk merasa aman, berpartisipasi, dan menunjukkan kompetensinya?</div>
+ </div>
+</section>
+
+<section id="K">
+ <div class="section-head"><div class="section-index">K</div><div><h2>Pertanyaan Pendalaman Materi</h2><p>Gunakan pertanyaan berikut untuk menganalisis, mengevaluasi, dan merancang solusi.</p></div></div>
+ <div class="card">
+  <div class="question"><p>1. Analisis Keberagaman</p><p>Sebuah sekolah memiliki peserta didik dari berbagai latar belakang sosial ekonomi. Guru mewajibkan seluruh peserta didik menggunakan laptop pribadi dalam setiap pembelajaran. Analisis kebijakan tersebut berdasarkan konsep equality dan equity. Apakah kebijakan tersebut sudah adil? Jelaskan argumentasi Anda.</p><textarea placeholder="Tuliskan analisis dan argumentasi Anda..."></textarea></div>
+  <div class="question"><p>2. Analisis Keberagaman Budaya</p><p>Seorang peserta didik sering diejek karena menggunakan logat daerah yang berbeda dari teman-temannya. Mengapa peristiwa tersebut bukan hanya persoalan komunikasi, tetapi juga berkaitan dengan pendidikan multikultural dan inklusif? Bagaimana seharusnya guru meresponsnya?</p><textarea placeholder="Tuliskan analisis dan respons guru..."></textarea></div>
+  <div class="question"><p>3. Analisis Peran Guru</p><p>Dalam satu kelas terdapat peserta didik dengan kemampuan akademik berbeda. Guru memberikan materi, metode, dan penilaian yang sama tanpa asesmen awal. Analisis kelemahan pendekatan tersebut. Bagaimana guru dapat mengakomodasi keberagaman tanpa menurunkan standar kompetensi?</p><textarea placeholder="Tuliskan analisis dan alternatif strategi..."></textarea></div>
+  <div class="question"><p>4. Evaluasi Praktik Pendidikan</p><p>Sebuah sekolah menyatakan dirinya inklusif karena telah menerima peserta didik penyandang disabilitas, tetapi belum menyediakan media pembelajaran aksesibel. Apakah sekolah tersebut telah menerapkan pendidikan inklusif secara optimal? Analisis berdasarkan akses, partisipasi, dan keberhasilan belajar.</p><textarea placeholder="Tuliskan evaluasi Anda..."></textarea></div>
+  <div class="question"><p>5. Perancangan Solusi</p><p>Anda menjadi guru Bahasa Indonesia di kelas dengan keberagaman kemampuan membaca, latar belakang budaya, dan kondisi ekonomi. Rancang tiga tindakan konkret untuk memastikan seluruh peserta didik dapat berpartisipasi aktif.</p><textarea placeholder="Tuliskan tiga tindakan konkret beserta alasannya..."></textarea></div>
+ </div>
+</section>
+
+<section id="L">
+ <div class="section-head"><div class="section-index">L</div><div><h2>Kesimpulan</h2><p>Pokok-pokok gagasan yang perlu dibawa ke praktik pendidikan.</p></div></div>
+ <div class="card">
+  <p>Keberagaman peserta didik merupakan karakteristik mendasar dalam penyelenggaraan pendidikan. Setiap peserta didik memiliki identitas, pengalaman, kemampuan, kebutuhan, dan latar belakang yang berbeda. Keberagaman meliputi dimensi kognitif, akademik, sosial ekonomi, bahasa, budaya, agama, gender, kondisi fisik, disabilitas, serta aspek psikologis dan sosial-emosional.</p>
+  <p>Dalam pendidikan, keberagaman harus dipahami sebagai kenyataan yang memerlukan respons pedagogis tepat. Pendidikan berkualitas bukan hanya memberikan akses untuk memasuki sekolah, tetapi juga memastikan peserta didik dapat berpartisipasi dan memperoleh pengalaman belajar bermakna.</p>
+  <div class="callout"><strong>Pesan utama:</strong> calon guru perlu mengenali keberagaman, menghindari stereotip dan diskriminasi, serta menciptakan lingkungan belajar yang aman, adil, dan inklusif.</div>
+ </div>
+</section>
+
+<section id="pustaka">
+ <div class="section-head"><div class="section-index">📚</div><div><h2>Daftar Pustaka</h2><p>Rujukan sebagaimana tercantum dalam materi sumber.</p></div></div>
+ <div class="card">
+  <h3>A. Sumber Indonesia</h3>
+  <ol class="ref-list">
+   <li>Anggraena, Y., Ginanto, D. E., Kesuma, A. T., &amp; Setiyowati, D. (2025). <i>Panduan pembelajaran dan asesmen pendidikan anak usia dini, jenjang pendidikan dasar, jenjang pendidikan menengah: Edisi revisi tahun 2025.</i> Badan Standar, Kurikulum, dan Asesmen Pendidikan.</li>
+   <li>Arriani, F., Agustiyawati, Rizki, A., Widiyanti, R., Wibowo, S., Tulalessy, C., Herawati, F., &amp; Maryanti, T. (2022). <i>Panduan pelaksanaan pendidikan inklusif.</i> Badan Standar, Kurikulum, dan Asesmen Pendidikan.</li>
+   <li>Kementerian Pendidikan Dasar dan Menengah. (2025). <i>Mendikdasmen dorong pendidikan inklusif untuk masa depan Indonesia.</i></li>
+   <li>Kementerian Pendidikan Dasar dan Menengah. (2025). <i>Wujudkan ekosistem pendidikan inklusif bermutu, Kemendikdasmen optimalkan Unit Layanan Disabilitas.</i></li>
+   <li>Republik Indonesia. (2003). <i>Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional.</i></li>
+   <li>Republik Indonesia. (2016). <i>Undang-Undang Nomor 8 Tahun 2016 tentang Penyandang Disabilitas.</i></li>
+   <li>Republik Indonesia. (2020). <i>Peraturan Pemerintah Nomor 13 Tahun 2020 tentang Akomodasi yang Layak untuk Peserta Didik Penyandang Disabilitas.</i></li>
+  </ol>
+  <h3>B. Sumber Internasional</h3>
+  <ol class="ref-list">
+   <li>CAST. (2024). <i>Universal Design for Learning Guidelines Version 3.0.</i> <a href="https://udlguidelines.cast.org/" target="_blank" rel="noopener">https://udlguidelines.cast.org/</a></li>
+   <li>UNESCO. (2020). <i>Global Education Monitoring Report 2020: Inclusion and Education, All Means All.</i> UNESCO. <a href="https://doi.org/10.54676/JJNK6989" target="_blank" rel="noopener">https://doi.org/10.54676/JJNK6989</a></li>
+   <li>UNICEF. (2024). <i>All In: Towards Tangible Solutions for Equity and Inclusion in Education.</i> UNICEF.</li>
+   <li>UNICEF. (2024). <i>In Focus: Quality Inclusive Education.</i> UNICEF Europe and Central Asia.</li>
+   <li>UNICEF. (n.d.). <i>Inclusive Education.</i></li>
+  </ol>
+ </div>
+</section>
+
+<section id="evaluasi">
+ <div class="section-head"><div class="section-index">★</div><div><h2>Cek Pemahaman</h2><p>Uji pemahaman konsep inti secara mandiri.</p></div></div>
+ <div class="card" id="quiz">
+  <div class="question"><p>1. Keberagaman peserta didik paling tepat dipahami sebagai…</p>
+   <label class="quiz-option"><input type="radio" name="q1" value="a"> Perbedaan nilai akademik saja</label>
+   <label class="quiz-option"><input type="radio" name="q1" value="b"> Perbedaan karakteristik, identitas, pengalaman, kemampuan, kebutuhan, dan latar belakang</label>
+   <label class="quiz-option"><input type="radio" name="q1" value="c"> Hambatan yang harus dihilangkan dari kelas</label>
+  </div>
+  <div class="question"><p>2. Konsep equity menekankan…</p>
+   <label class="quiz-option"><input type="radio" name="q2" value="a"> Memberi dukungan sesuai kondisi dan hambatan peserta didik</label>
+   <label class="quiz-option"><input type="radio" name="q2" value="b"> Memberi fasilitas identik tanpa pengecualian</label>
+   <label class="quiz-option"><input type="radio" name="q2" value="c"> Menurunkan standar kompetensi</label>
+  </div>
+  <div class="question"><p>3. Tiga dimensi penting pendidikan inklusif adalah…</p>
+   <label class="quiz-option"><input type="radio" name="q3" value="a"> Seleksi, kompetisi, dan kelulusan</label>
+   <label class="quiz-option"><input type="radio" name="q3" value="b"> Materi, metode, dan ujian</label>
+   <label class="quiz-option"><input type="radio" name="q3" value="c"> Akses, partisipasi, dan keberhasilan belajar</label>
+  </div>
+  <div class="question"><p>4. Prinsip UDL meliputi…</p>
+   <label class="quiz-option"><input type="radio" name="q4" value="a"> Satu metode, satu media, satu bentuk ujian</label>
+   <label class="quiz-option"><input type="radio" name="q4" value="b"> Engagement, representation, action and expression</label>
+   <label class="quiz-option"><input type="radio" name="q4" value="c"> Hafalan, latihan, dan hukuman</label>
+  </div>
+  <div class="question"><p>5. Respons tepat terhadap ejekan karena logat daerah adalah…</p>
+   <label class="quiz-option"><input type="radio" name="q5" value="a"> Membiarkannya agar siswa terbiasa</label>
+   <label class="quiz-option"><input type="radio" name="q5" value="b"> Meminta siswa menghilangkan logatnya</label>
+   <label class="quiz-option"><input type="radio" name="q5" value="c"> Menghentikan ejekan dan membangun penghargaan terhadap variasi bahasa</label>
+  </div>
+  <button class="btn" onclick="checkQuiz()">Periksa Jawaban</button>
+  <div id="result" class="feedback" aria-live="polite"></div>
+ </div>
+</section>
+<div class="footer">© Modul pembelajaran digital • Keberagaman Peserta Didik dalam Pendidikan<br>Dr. Ifit Novita Sari, S. Sos., M. Pd. • PBSI FKIP Universitas Islam Malang</div>
+</main>
+<script>
+function toggleNav(){document.getElementById('sidebar').classList.toggle('open')}
+const links=[...document.querySelectorAll('.nav a')];
+links.forEach(a=>a.addEventListener('click',()=>{links.forEach(x=>x.classList.remove('active'));a.classList.add('active');document.getElementById('sidebar').classList.remove('open')}));
+const sections=[...document.querySelectorAll('main section')];
+function updateProgress(){let max=document.documentElement.scrollHeight-innerHeight;let pct=max>0?Math.min(100,Math.round(scrollY/max*100)):100;document.getElementById('bar').style.width=pct+'%';document.getElementById('pct').textContent=pct+'%';let current=sections.filter(s=>s.getBoundingClientRect().top<innerHeight*.35).pop();if(current){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+current.id))}}
+addEventListener('scroll',updateProgress);updateProgress();
+function checkQuiz(){const key={q1:'b',q2:'a',q3:'c',q4:'b',q5:'c'};let score=0,answered=0;for(let q in key){let v=document.querySelector('input[name="'+q+'"]:checked');if(v){answered++;if(v.value===key[q])score++}}let el=document.getElementById('result');if(answered<5){el.textContent='Silakan jawab semua 5 pertanyaan terlebih dahulu.';el.style.color='#a84f00';return}el.textContent='Skor Anda: '+score+'/5. '+(score===5?'Hebat! Semua jawaban benar.':score>=3?'Baik. Pelajari kembali bagian yang belum tepat.':'Ayo baca kembali materi, lalu coba lagi.');el.style.color=score>=4?'#24734a':'#a84f00'}
+</script>
+</body></html>
